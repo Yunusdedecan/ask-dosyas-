@@ -1,0 +1,76 @@
+body {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  background-color: #ffe6f0;
+  padding: 50px;
+}
+
+h1 {
+  color: #e60073;
+  font-size: 28px;
+}
+
+img {
+  width: 200px;
+  margin-top: 20px;
+}
+
+.buttons {
+  margin-top: 30px;
+  position: relative;
+  height: 150px;
+}
+
+button {
+  font-size: 20px;
+  padding: 15px 30px;
+  margin: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: absolute;
+}
+
+#yesBtn {
+  background-color: #28a745;
+  color: white;
+  left: 30%;
+  top: 50%;
+}
+
+#noBtn {
+  background-color: #dc3545;
+  color: white;
+  left: 60%;
+  top: 50%;
+}
+
+#message {
+  margin-top: 40px;
+  font-size: 28px;
+  color: #ff4081;
+}
+
+.fullscreen-yes {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  font-size: 80px;
+  z-index: 9999;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.love-message {
+  font-size: 36px;
+  color: white;
+  text-shadow: 2px 2px 5px #e60073;
+}
